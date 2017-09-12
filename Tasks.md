@@ -67,7 +67,7 @@ The Ovation-CI architecture that we have in mind is shown in the image below. It
 
 The following are the components of the above architecture,
 
-#### Endpoints
+### Endpoints
 An endpoint is a REST API available in the Ovation-CI server. These APIs are the endpoints for any communication with it. The following are the endpoints that are mentioned in the above architecture.
 
 **1. /train** can be called when a chatbot developer wants to develop his/her own model (e.g., an insurance enquiry bot). This endpoint receives data in the format
@@ -106,15 +106,48 @@ An endpoint is a REST API available in the Ovation-CI server. These APIs are the
             "value": "Techniker Krankenkasse",
             "entity": "organisation"
           }
+        ]
       }
     ]
 }
-   
 ```
 
 We used the above example from [**rasa-nlu-trainer**](https://github.com/RasaHQ/rasa-nlu-trainer), which can be used to generate data in this format. This data format is also an example and we expect our participants to come up with their own innovative ideas for structuring the data too.
 
-`/train` invokes the **pipeline**, which processes the data that `/train` receives and trains the individual **Blocks** of the pipeline. 
+`/train` invokes the **pipeline**, which processes the data that `/train` receives and trains the individual **Blocks** of the pipeline.
+
+**2. /ovation** can be called when a users' query needs to be processed. Given a query like `http://<your-domain>:<port>/ovation/q="hello ovation"` this endpoint should return a json like
+
+```json
+{
+  "query": "hello Ovation",
+  "intents": [
+    {
+      "intent": "greetings",
+      "intent_id": 1,
+      "confidence": 0.85
+    },
+    {
+      "intent": "welcome",
+      "intent_id": 2,
+      "confidence": 0.15
+    }
+    ],
+    "entities": [
+        {
+          "start": 6,
+          "end": 12,
+          "value": "Ovation",
+          "entity": "organisation",
+          "confidence": 0.76
+        }
+    ]
+}
+```
+
+This endpoint invokes the `predict()` method of all the **Blocks** in the Pipeline
+
+***More details on Blocks and Pipeline in the following sections***
 
 **What is a Pipeline?**
 
