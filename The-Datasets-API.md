@@ -92,7 +92,10 @@ When you instantiate an object of one of the supported datasets, a vocabulary is
 # Instantiate a new object of the dataset STS
 sts = STS()
 
-#
+# Creates a new vocabulary. This will create new files for the
+# vocabulary with names related to the parameter `name`. It will
+# also change internal variables in `sts` to point to these new
+# files.
 sts.create_vocabulary(
                   # Only tokens appearing at least `min_frequency`
                   # times in the dataset will be inserted in the
