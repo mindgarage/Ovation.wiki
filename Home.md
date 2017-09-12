@@ -38,7 +38,7 @@ To give you a heads up, and a buffer to prepare for OSA-alpha we recommend you t
 
 6. [**Using the Template Models**]: How to use existing templates to write your own model in minutes
 
-9. [**Voice Interface**]: How to use the Ovation voice interface to build a voice based bot
+9. [**Ovation-voice**]: How to use the Ovation voice interface to build a voice based bot
 
 7. [**Tools and Utilities**]: How to use some tools and utility scripts that Ovation provides
 
