@@ -1,6 +1,6 @@
 # Introduction
 
-In this wiki, we will explain how to use the [Ovation framework](https://github.com/mindgarage/Ovation) to build components of a chatbot. For Ovation Summer Academy alpha (OSA-alpha) we have defined some tasks and business use-cases that the participating teams can choose from and work on during the course of the event. We have prepared these tasks such that they cover the scientific end of Conversational Intelligence (CI) and at the same time focus on realistic business scenarios that can make use of CI.
+In this wiki, we will explain how to use the [Ovation framework](https://github.com/mindgarage/Ovation) to build components of a chatbot. For **Ovation Summer Academy alpha** (OSA-alpha) we have defined some tasks and business use-cases that the participating teams can choose from and work on during the course of the event. We have prepared these tasks such that they cover the scientific end of **Conversational Intelligence** (CI) and at the same time focus on realistic business scenarios that can make use of **Conversational Intelligence**.
 
 We looked at the profiles of the participants and saw that we have a mix of people who have a good experience in CI and some who know about existing solutions but do not have a hands-on experience. We believe that it will be a huge learning experience for all the participants no matter what their experience level is. The following sections will explain how to prepare for OSA-alpha and what are the contents of this wiki.
 
@@ -23,7 +23,6 @@ To give you a heads up, and a buffer to prepare for OSA-alpha we recommend you t
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. [**Training a Rasa bot**](https://rasa-nlu.readthedocs.io/en/latest/): This will help you in developing the demos of the use-cases at OSA-alpha.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. [**Building a Slackbot with Rasa**](https://velotio.com/blog/2017/5/5/building-an-intelligent-chatbot-using-botkit-and-rasa): This will help you in developing the demos of the use-cases at OSA-alpha.
-
 
 # Contents
 
