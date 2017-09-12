@@ -4,7 +4,7 @@ At OSA-alpha, we are aiming at solving five important tasks in Conversational In
 
 **1. A Deep Conversational Framework (Ovation-CI)**: Build a deep learning based Conversational Intelligence Framework that is actively trainable, stand-alone deployable, RESTful and easily extendable.
 
-**2. Core Components of (Ovation-CI):** Develop the building blocks of a Conversational Intelligence framework, which are,
+**2. Core Components of Ovation-CI:** Develop the building blocks of a Conversational Intelligence framework, which are,
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**a.** **Intent Classification**
 
@@ -106,11 +106,9 @@ An endpoint is a REST API available in the Ovation-CI server. These APIs are the
             "value": "Techniker Krankenkasse",
             "entity": "organisation"
           }
-        ]
-      }
-    }
-  ]
+    ]
 }
+   
 ```
 
 We used the above example from [**rasa-nlu-trainer**](https://github.com/RasaHQ/rasa-nlu-trainer), which can be used to generate data in this format. This data format is also an example and we expect our participants to come up with their own innovative ideas for structuring the data too.
