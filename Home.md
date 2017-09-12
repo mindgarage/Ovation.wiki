@@ -36,7 +36,7 @@ The pages below describe what is present in the Ovation Framework. We start by d
 
 3. [**Components of Ovation**](https://github.com/mindgarage/Ovation/wiki/Components-of-Ovation): Description of all the components of Ovation
 
-4. [**The Datasets API**](https://github.com/mindgarage/Ovation/wiki/Using-the-Datasets-API): Information on how to access data present in the supported datasets, and which datasets are available.  
+4. [**The Datasets API**](https://github.com/mindgarage/Ovation/wiki/The-Datasets-API): Information on how to access data present in the supported datasets, and which datasets are available.  
 
 5. [**Build your own Model**](https://github.com/mindgarage/Ovation/wiki/Build-your-own-Model): How to create your own model using Ovation 
 
