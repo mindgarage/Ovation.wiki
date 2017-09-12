@@ -149,7 +149,21 @@ This endpoint invokes the `predict()` method of all the **Blocks** in the Pipeli
 
 ***More details on Blocks and Pipeline in the following sections***
 
-**What is a Pipeline?**
+### Block
+
+A pipeline is built up of **Blocks**. Blocks can be run in two modes. **(1)** Train and (2) Predict. In the **Train** mode a Block needs to be trained given some input data, and in **Predict** some inference needs to be made on a query or some information needs to be extracted from the users' query. Blocks are ideally Classes which implement the following methods,
+
+1. `preinit()`: Initialize or load all the files and datastructures that will be rerquired throughout the Block.
+
+2. `train()`: When called, should train a model (if required) which will later be used to make some inferences on the users' query or extarct some information out of it.
+
+3. `save()`: Save the traind model (if any) to disk.  
+
+4. `cleanup()`: release resources (if any).
+
+5. `infer()`: When called, should make an inference on the users query and return the inference.
+
+### Pipeline
 
 A pipeline is a sequence of text processing blocks, which receives a text as input and gives extracted information from the text as output. E.g., if the input text is `/train/?q="Techniker Krankenkasse offices in Kaiserslautern"` the response from the pipeline should be 
 
