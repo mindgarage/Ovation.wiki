@@ -26,6 +26,10 @@ To give you a heads up, and a buffer to prepare for OSA-alpha we recommend you t
 
 # Contents
 
+The pages below describe what is present in the Ovation Framework. We start by describing what tasks we are focusing on, and follow with an example on how to use the framework.
+
+** (Proceed the description of the chapters...) **
+
 1. [**Tasks**](https://github.com/mindgarage/Ovation/wiki/Tasks): Tasks descriptions and how to address them.
 
 2. [**Ovation by Example**](https://github.com/mindgarage/Ovation/wiki/Ovation-by-Example): An example of how to use the Ovation framework and its various modules
@@ -38,8 +42,8 @@ To give you a heads up, and a buffer to prepare for OSA-alpha we recommend you t
 
 6. [**Using Templates**](https://github.com/mindgarage/Ovation/wiki/Using-Templates): How to use existing templates to write your own model in minutes
 
-9. [**Ovation-voice**](https://github.com/mindgarage/Ovation/wiki/Ovation-Voice): How to use the Ovation voice interface to build a voice based bot
+7. [**Ovation-voice**](https://github.com/mindgarage/Ovation/wiki/Ovation-Voice): How to use the Ovation voice interface to build a voice based bot
 
-7. [**Tools and Utilities**](https://github.com/mindgarage/Ovation/wiki/Tools-and-Utilities): How to use some tools and utility scripts that Ovation provides
+8. [**Tools and Utilities**](https://github.com/mindgarage/Ovation/wiki/Tools-and-Utilities): How to use some tools and utility scripts that Ovation provides
 
-8. [**Contribution Guidelines**](https://github.com/mindgarage/Ovation/wiki/Contribution-Guidelines): How to contribute to the Ovation framework
+9. [**Contribution Guidelines**](https://github.com/mindgarage/Ovation/wiki/Contribution-Guidelines): How to contribute to the Ovation framework
