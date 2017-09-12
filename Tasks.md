@@ -175,9 +175,11 @@ In the Infer Mode the `infer()` method of the Block is called and the output is 
 
 Every Block has three phases in its life cycle.
 
-1. `initializing`: Called when 
-2. `is_training`
-3. `is_inferring`
+1. `initializing`: `preinit()`
+2. `is_training`: `train()`, `save()`, `cleanup()`
+3. `is_inferring` `infer()`
+
+The methods that are called during this phase are mentioned on the right. These phases are invoked at specific phases of a **Pipeline's** life cycle (explained in the section below).
 
 ### Pipeline
 
