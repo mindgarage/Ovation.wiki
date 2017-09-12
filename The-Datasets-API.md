@@ -6,7 +6,9 @@ Ovation provides classes for accessing several datasets through the same API. Th
 
 ## Getting a batch
 
-The code below initializes an object of the type `Acner`. `Acner` is one of the 14 datasets supported by Ovaion. (you can get an overview of the supported datasets in the section Supported Datasets below.)
+The code below initializes an object of the type `Acner`. `Acner` is one of the 14 datasets supported by Ovaion. (you can get an overview of the supported datasets in the section
+[Supported Datasets](https://github.com/mindgarage/Ovation/wiki/The-Datasets-API#supported-datasets)
+below.)
 
 ```python
 # Instantiates a new element of the class of the dataset
