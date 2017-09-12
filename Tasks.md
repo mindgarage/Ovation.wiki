@@ -106,6 +106,7 @@ An endpoint is a REST API available in the Ovation-CI server. These APIs are the
             "value": "Techniker Krankenkasse",
             "entity": "organisation"
           }
+      }
     ]
 }
    
