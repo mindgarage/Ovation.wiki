@@ -188,37 +188,18 @@ A **Pipeline** is a sequence of Blocks. Like Blocks, a Pipeline also has a life 
 2. `is_training`: In this phase, all the Blocks are run in their **Train** mode
 3. `is_inferring`: In this phase, all the Blocks are run in their **Infer** mode  
 
+In the architecture diagram, the numbers in yellow circles show the sequence in which the methods will be called. This should help you connect the dots and understand the idea of Pipelines and Blocks better.
+
 ### Dynamic Loading of Blocks and the Pipeline
 
-Keep in mind that the Ovation-CI framework needs to be easily extensible. So, Pipelines should be ideally defined de
-#### The Life
-
-a  which receives a text as input and gives extracted information from the text as output. E.g., if the input text is `/train/?q="Techniker Krankenkasse offices in Kaiserslautern"` the response from the pipeline should be 
+Keep in mind that the Ovation-CI framework needs to be easily extensible. So, Pipelines should be ideally defined in a config file and all the Blocks should be loaded at runtime. E.g., if you decide to create a config file called `config.json` you can use a list to keep the Class names of all the Blocks. This list could be used in your code to load individual Blocks.
 
 ```json
 {
-  "query": "Techniker Krankenkasse offices in Kaiserslautern",
-  "intents": [
-    {
-      "intent": "inquiry",
-      "intent_id": 1,
-      "confidence": 0.85
-    },
-    {
-      "intent": "affirm",
-      "intent_id": 2,
-      "confidence": 0.15
-    }
-    ],
-    "entities": [
-        {
-          "start": 6,
-          "end": 12,
-          "value": "Ovation",
-          "entity": "organisation",
-          "confidence": 0.76
-        }
-    ]
+  "pipeline": ["IntentCliassifier", "EntityRecognizer", "SentimentAnalyzer", "ResponseBuilder"]
 }
 ```
 
+### Additional Information
+
+Note that we have not defined the method signatures, data-structures and the data flow. These things are subject to change as they will depend a lot on how you wish to implement Ovation-CI. The other modules that we have defined can be changed too if you have a new innovative idea to implement them. Keep in mind that this is just to help you get the idea and not to force you to implement something exactly the same.
