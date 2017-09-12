@@ -26,20 +26,20 @@ To give you a heads up, and a buffer to prepare for OSA-alpha we recommend you t
 
 # Contents
 
-1. [**Tasks**]: Tasks descriptions and how to address them.
+1. [**Tasks**](https://github.com/mindgarage/Ovation/wiki/Tasks): Tasks descriptions and how to address them.
 
-2. [**Ovation by Example**]: An example of how to use the Ovation framework and its various modules
+2. [**Ovation by Example**](https://github.com/mindgarage/Ovation/wiki/Ovation-by-Example): An example of how to use the Ovation framework and its various modules
 
-3. [**Components of Ovation**]: Description of all the components of Ovation
+3. [**Components of Ovation**](https://github.com/mindgarage/Ovation/wiki/Components-of-Ovation): Description of all the components of Ovation
 
-4. [**Using the Datasets API**]: How to use the Datasets API and build models faster  
+4. [**Using the Datasets API**](https://github.com/mindgarage/Ovation/wiki/Using-the-Datasets-API): How to use the Datasets API and build models faster  
 
-5. [**Build your own Model**]: How to create your own model using Ovation 
+5. [**Build your own Model**](https://github.com/mindgarage/Ovation/wiki/Build-your-own-Model): How to create your own model using Ovation 
 
-6. [**Using the Template Models**]: How to use existing templates to write your own model in minutes
+6. [**Using Templates**](https://github.com/mindgarage/Ovation/wiki/Using-Templates): How to use existing templates to write your own model in minutes
 
-9. [**Ovation-voice**]: How to use the Ovation voice interface to build a voice based bot
+9. [**Ovation-voice**](https://github.com/mindgarage/Ovation/wiki/Ovation-Voice): How to use the Ovation voice interface to build a voice based bot
 
-7. [**Tools and Utilities**]: How to use some tools and utility scripts that Ovation provides
+7. [**Tools and Utilities**](https://github.com/mindgarage/Ovation/wiki/Tools-and-Utilities): How to use some tools and utility scripts that Ovation provides
 
-8. [**Contribution Guidelines**]: How to contribute to the Ovation framework
+8. [**Contribution Guidelines**](https://github.com/mindgarage/Ovation/wiki/Contribution-Guidelines): How to contribute to the Ovation framework
