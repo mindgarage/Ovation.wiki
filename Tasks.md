@@ -183,7 +183,17 @@ The methods that are called during this phase are mentioned on the right. These 
 
 ### Pipeline
 
-A pipeline is a sequence of text processing blocks, which receives a text as input and gives extracted information from the text as output. E.g., if the input text is `/train/?q="Techniker Krankenkasse offices in Kaiserslautern"` the response from the pipeline should be 
+A **Pipeline** is a sequence of Blocks. Like Blocks, a Pipeline also has a life cycle with three phases, which are
+1. `initializing`: In which the `preinit()` of all the Blocks are called.
+2. `is_training`: In this phase, all the Blocks are run in their **Train** mode
+3. `is_inferring`: In this phase, all the Blocks are run in their **Infer** mode  
+
+### Dynamic Loading of Blocks and the Pipeline
+
+Keep in mind that the Ovation-CI framework needs to be easily extensible. So, Pipelines should be ideally defined de
+#### The Life
+
+a  which receives a text as input and gives extracted information from the text as output. E.g., if the input text is `/train/?q="Techniker Krankenkasse offices in Kaiserslautern"` the response from the pipeline should be 
 
 ```json
 {
