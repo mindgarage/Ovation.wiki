@@ -26,13 +26,15 @@ To give you a heads up, and a buffer to prepare for OSA-alpha we recommend you t
 
 # Contents
 
-The pages below describe what is present in the Ovation Framework. We start by describing what tasks we are focusing on, and follow with an example on how to use the framework.
+The pages below describe what is present in the Ovation Framework. In _PART I_ by describing what tasks we are focusing on, and follow with an example on how to use the framework. We then proceed (_PART II_) to a description of each of the Components of the Ovation Framework. Finally, in _PART III_ we describe contribution guidelines.
 
-** (Proceed the description of the chapters...) **
+### PART I
 
 1. [**Tasks**](https://github.com/mindgarage/Ovation/wiki/Tasks): Tasks descriptions and how to address them.
 
 2. [**Ovation by Example**](https://github.com/mindgarage/Ovation/wiki/Ovation-by-Example): An example of how to use the Ovation framework and its various modules
+
+### PART II
 
 3. [**Components of Ovation**](https://github.com/mindgarage/Ovation/wiki/Components-of-Ovation): Description of all the components of Ovation
 
@@ -45,5 +47,7 @@ The pages below describe what is present in the Ovation Framework. We start by d
 7. [**Ovation-voice**](https://github.com/mindgarage/Ovation/wiki/Ovation-Voice): How to use the Ovation voice interface to build a voice based bot
 
 8. [**Tools and Utilities**](https://github.com/mindgarage/Ovation/wiki/Tools-and-Utilities): How to use some tools and utility scripts that Ovation provides
+
+### PART III
 
 9. [**Contribution Guidelines**](https://github.com/mindgarage/Ovation/wiki/Contribution-Guidelines): How to contribute to the Ovation framework
