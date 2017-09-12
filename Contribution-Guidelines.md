@@ -24,3 +24,5 @@ my_new_variable = some_function()
 ```sh
 git merge --no-ff my-team/feature/my-new-feature
 ```
+
+These are actually our adapted version (without some things that we didn't like) of the Google guidelines. You can take a look at their recommendations [here](https://google.github.io/styleguide/pyguide.html).
