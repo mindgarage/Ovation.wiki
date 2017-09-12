@@ -2,7 +2,7 @@
 
 At OSA-alpha, we are aiming at solving five important tasks in Conversational Intelligence. These tasks have been developed keeping in mind their business utility and scientific contribution. The following are the tasks 
 
-**1. A Deep Conversational Framework (Ovation-CI)**: Build a deep learning based Conversational Intelligence Framework that is actively trainable, stand-alone deployable, RESTful and easily extendable.
+**1. A Deep Conversational Framework (Ovation-CI)**: Build a deep learning based Conversational Intelligence Framework that is actively trainable, stand-alone deployable, RESTful and easily extensible.
 
 **2. Core Components of Ovation-CI:** Develop the building blocks of a Conversational Intelligence framework, which are,
 
@@ -57,7 +57,7 @@ This framework needs to have four important features, which are,
 }
 ```
 
-**4. Easily Extendable:** **Ovation-CI** should be easily extendable by having scope for adding new components to its processing pipeline (described below).
+**4. Easily Extensible:** **Ovation-CI** should be easily extensible by having scope for adding new components to its processing pipeline (described below).
 
 ## Ovation-CI Architecture
 
@@ -170,6 +170,14 @@ In the train mode the **Block** receives some data and it calles the `train()`, 
 #### The Infer Mode
 
 In the Infer Mode the `infer()` method of the Block is called and the output is collected before moving on to the next **Block**.
+
+#### Life Cycle of a Block
+
+Every Block has three phases in its life cycle.
+
+1. `initializing`: Called when 
+2. `is_training`
+3. `is_inferring`
 
 ### Pipeline
 
