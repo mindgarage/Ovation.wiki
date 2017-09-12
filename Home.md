@@ -46,7 +46,7 @@ The pages below describe what is present in the Ovation Framework. In _PART I_ b
 
 7. [**Ovation-voice**](https://github.com/mindgarage/Ovation/wiki/Ovation-Voice): How to use the Ovation voice interface to build a voice based bot;
 
-8. [**Tools**](https://github.com/mindgarage/Ovation/wiki/Tools-and-Utilities): How to use some of the additional tools that Ovation provides;
+8. [**Tools**](https://github.com/mindgarage/Ovation/wiki/Tools): How to use some of the additional tools that Ovation provides;
 
 ### PART III
 
