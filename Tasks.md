@@ -151,17 +151,25 @@ This endpoint invokes the `predict()` method of all the **Blocks** in the Pipeli
 
 ### Block
 
-A pipeline is built up of **Blocks**. Blocks can be run in two modes. **(1)** Train and (2) Predict. In the **Train** mode a Block needs to be trained given some input data, and in **Predict** some inference needs to be made on a query or some information needs to be extracted from the users' query. Blocks are ideally Classes which implement the following methods,
+A pipeline is built up of **Blocks**. Blocks can be run in two modes. **(1)** Train and (2) Infer. In the **Train** mode a Block needs to be trained given some input data, and in **Infer** some inference needs to be made on a query or some information needs to be extracted from the users' query. Blocks are ideally Classes which implement the following methods,
 
-1. `preinit()`: Initialize or load all the files and datastructures that will be rerquired throughout the Block.
+1. `preinit()`: Initialize or load all the files and data structures that will be required throughout the Block.
 
-2. `train()`: When called, should train a model (if required) which will later be used to make some inferences on the users' query or extarct some information out of it.
+2. `train()`: When called, should train a model (if required) which will later be used to make some inferences on the users' query or extract some information out of it.
 
-3. `save()`: Save the traind model (if any) to disk.  
+3. `save()`: Save the trained model (if any) to disk.  
 
 4. `cleanup()`: release resources (if any).
 
-5. `infer()`: When called, should make an inference on the users query and return the inference.
+5. `infer()`: When called, should make an inference on the user's query and return the inference.
+
+#### The Train Mode
+
+In the train mode the **Block** receives some data and it calles the `train()`, `save()`, and `cleanup()` methods one after the other. This makes sure that a new model has been trained and persisted for future use.
+
+#### The Infer Mode
+
+In the Infer Mode the `infer()` method of the Block is called and the output is collected before moving on to the next **Block**.
 
 ### Pipeline
 
