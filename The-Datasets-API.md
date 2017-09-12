@@ -50,7 +50,7 @@ Below is a description of each one of the datasets:
 
 ## Getting a batch
 
-The code below initializes an object of the type `Acner`. `Acner` is one of the 14 datasets supported by Ovaion. (you can get an overview of the supported datasets in the section
+The code below initializes an object of the type `Acner`. `Acner` is one of the 14 datasets supported by Ovation. (you can get an overview of the supported datasets in the section
 [Supported Datasets](https://github.com/mindgarage/Ovation/wiki/The-Datasets-API#supported-datasets)
 below.)
 
