@@ -6,6 +6,11 @@ Ovation provides classes for accessing several datasets through the same API. Th
 
 The table below show the datasets supported by Ovation. It may be still incomplete, and we are working on supporting more datasets in the future. The descriptions of the datasets are generally excerpts of the official websites.
 
+In the table below,
+ * **IC**: Intent Classification
+ * **NER**: Named Entity Recognition
+ * **SA**: Sentiment Analysis
+
 |             **Dataset**             |      **Class**      | **Task** |                                            **Licence**                                           |                                                                                                                                                                                                                                                                  **Description**                                                                                                                                                                                                                                                                 |
 |:-----------------------------------:|:-------------------:|:--------:|:------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 |                 STS                 |    STS, STSLarge    |    IC    |                                             Multiple?                                            |                                                                                                                                                                                                                                                      This is a merge of all the IC datasets                                                                                                                                                                                                                                                      |
@@ -70,16 +75,44 @@ sts = STS()
 
 #
 sts.create_vocabulary(
-                  #                                                 |
-                  # 
-                  min_frequency=min_frequency,
-                  tokenizer=tokenizer,
-                  downcase=downcase,
-                  max_vocab_size=max_vocab_size,
-                  name=name)
+                  # Only tokens appearing at least `min_frequency`
+                  # times in the dataset will be inserted in the
+                  # vocabulary.
+                  min_frequency=10,
+                  # Chooses the tokenizer to be used to create the
+                  # vocabulary. Possible options are 'spacy', 'nltk',
+                  # 'split' and 'other'.
+                  # The 'split' tokenizer is just a call to
+                  # `str.split(' ')`.
+                  tokenizer='split',
+                  # If `downcase` is true, then the counting of words
+                  # in the dataset is not case sensitive. While this
+                  # may be useful for English, notice that this may
+                  # dangerous for German, where capitalized words are
+                  # very common.
+                  downcase=False,
+                  # After all words were counted, we still discard
+                  # some of the less frequent words so that the size
+                  # of the vocabulary does not exceed
+                  # `max_vocab_size`.
+                  max_vocab_size=10000,
+                  # The `name` is useful to indicate the name of the
+                  # new files to be created and stored in the hard
+                  # disk.
+                  name='my_new_vocab',
+                  # If `load_w2v` is True, then it will create a new
+                  # vector representation for each one of the words
+                  # in the vocabulary (which is what we want). If it
+                  # is False, then it won't change the current vector
+                  # representations.
+                  load_w2v=True)
+
+# With the new vocabulary created, we can, for example, start a new
+# model. E.g.,
+train(sts, sts.metadata_path, sts.w2v)
+
+# (see the code templates for an idea of what the call to `train`
+# above means)
 ```
 
 For example, you could consider that your vocabulary is too big or too small. One way to change the size of the vocabulary by only considering tokens that appear at least a certain number _n_ of times in the dataset. For all our datasets, this number _n_ is 5. This may not be suited for very small datasets, where actually relevant tokens might appear only once or twice. On the other hand, if a dataset is too big, then even very irrelevant tokens might appear many more times than 5.
-
-
-
