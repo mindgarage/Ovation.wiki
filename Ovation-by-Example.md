@@ -10,6 +10,9 @@ It is recommended to complete the basic requirements mentioned in the [**How to 
 
 Let us build a **Tweet Emotion Classifier** from scratch.
 
+## Imports
+Import the reqired packages
+
 ```python
 from keras.models import Sequential
 from keras.layers import Dense
@@ -20,7 +23,12 @@ from keras.layers import LSTM
 from keras.layers import Conv1D
 from keras.layers import MaxPooling1D
 from datasets import TwitterEmotion
+```
 
+## Instantiate a Dataset Object
+Create an object of a Dataset Class and get the preloaded word2vec matrix corresponding to its vocabulary. Then, open the train, validation and test splits.
+
+```python
 # Instantiate a TwitterEmotion dataset object
 te = TwitterEmotion()
 
@@ -31,7 +39,12 @@ w2v = te.w2v
 te.train.open(fold=0)
 te.validation.open(fold=0)
 te.test.open(fold=0)
+```
 
+## Set the Hyper-Parameters
+Set all the hyper-parameters required for training your model.
+
+```python
 # Set some hyper-parameters
 
 vocab_size = te.vocab_size
@@ -49,7 +62,12 @@ lstm_output_size = 70
 # Training
 batch_size = 30
 epochs = 2
+```
 
+## Build The Model
+Build  your Model using the Keras Sequential API. Note that the Embedding Layer is initialized with the preloaded word2vec from the Dataset object.
+
+```python
 # Build the model using Keras Sequential API
 print('Building the Model...')
 model = Sequential()
@@ -69,8 +87,36 @@ model.add(Activation('sigmoid'))
 # Compile the model for the classification task
 model.compile(loss='categorical_crossentropy',
               optimizer='adam', metrics=['accuracy'])
+```
 
+## Start Training
+
+```python
 # Boilerplate to keep track of the minimum validation loss and the previous epoch
+min_val_loss = float("inf")
+prev_epoch = 0
+
+# Train till the max epocs has been reached
+while te.train.epochs_completed < epochs:
+    print('Training epoch {}'.format(te.train.epochs_completed))
+
+    # Sample a training batch from the dataset object with text padded to a max length
+    # Each instance in the batch will have all the Named Entities marked. E.g., in USA -> in BOE USA EOE,
+    # where BOE is a token for Begin of Entity and EOE is a token for End of Entity. The target classes will be 
+    # one-hot encoded
+    train_batch = te.train.next_batch(batch_size=batch_size, pad=maxlen, 
+                                      one_hot=True, mark_entities=True)
+
+    # Train the batch
+    [loss, accuracy] = model.train_on_batch(train_batch.text,  
+                                            train_batch.emotion)
+```
+
+## Keep Track of the Validation Loss
+It is a good practice to check the validation loss from time to time (one epoch in this case). To do so, we will extend the previous section with the following code.
+
+```python
+ Boilerplate to keep track of the minimum validation loss and the previous epoch
 min_val_loss = float("inf")
 prev_epoch = 0
 
@@ -120,7 +166,12 @@ while te.train.epochs_completed < epochs:
             model.save('model_{}.h5'.format(te.train.epochs_completed))
             # Change the minimum validation loss to the current validation loss
             min_val_loss = avg_val_loss
+```
 
+## Finally Test your Model
+Once you have finished training the model you need to test it with the test data. The following code will iterate over the test set and generate some results.
+
+```python
 # Test the model on the test set
 print('Testing')
 
