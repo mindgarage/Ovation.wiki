@@ -67,7 +67,7 @@ The Model template is nothing but a class that has some methods that you may or 
 
 You can extend this template by adding your own methods. Ideally, we had planned to have Base Classes for a different type of models that could be extended to build your own model. But we realised that every model has its own unique requirements and subtleties that would force you to create your own Class and not use the Base Class. So in **Ovation-CI Version 1.0** we have not implemented the Base Classes and kept it open for the participants to be creative and come up with the best possible way to create their model Classes. We hope to see a lot of variety in OSA and accordingly create Base Classes for different types of models in Ovation-CI Version 2.0
 
-# Example: A Seamese CNN BLSTM Model
+# Example: A Siamese CNN BLSTM Model
 
 ```python
 import os
