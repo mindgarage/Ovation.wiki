@@ -2,7 +2,7 @@
 
 At OSA-alpha, we are aiming at solving five important tasks in Conversational Intelligence. These tasks have been developed keeping in mind their business utility and scientific contribution. The following are the tasks 
 
-**1. [A Deep Conversational Framework (Ovation-CI)](https://github.com/mindgarage/Ovation/wiki/Tasks#1-a-deep-learning-based-conversational-framework-ovation-ci)**: Build a deep learning based Conversational Intelligence Framework that is actively trainable, stand-alone deployable, RESTful and easily extensible.
+**1. [A Deep Conversational Framework (Ovation-CI)](https://github.com/mindgarage/Ovation/wiki/Tasks#1-a-deep-learning-based-conversational-framework-ovation-ci)**: Build a deep learning based Conversational Intelligence Framework that is actively trainable, stand-alone deployable, is RESTful and easily extensible.
 
 **2. Core Components of Ovation-CI:** Develop the building blocks of a Conversational Intelligence framework, which are,
 
@@ -16,11 +16,11 @@ At OSA-alpha, we are aiming at solving five important tasks in Conversational In
 
 **4. [Ovation Voice](https://github.com/mindgarage/Ovation/wiki/Tasks#4-ovation-voice):** Develop demos for the same use-cases **(as mentioned above)** using the Ovation Voice Interface.
 
-The following sections will describe each of them in detail.
+The following sections will describe each of these tasks in detail.
 
 # 1. A Deep Learning based Conversational Framework (Ovation-CI)
 
-Every chatbot is built upon a Conversational Intelligence framework that is composed of many components. These components enable the chatbot with various functionalities like **(1)** classifying the intent of what the user said **(2)** extracting the entities of in the users' statement **(3)** extracting the sentiment of the users' statement, **(4)** generating a response or sampling a response from a predefined set of responses, as a reply to the users' statement (query). A conversational Intelligence framework is not limited to just these components. It can have any other component that helps in making the conversation more natural with a user or extract information from what the user said. 
+Every chatbot is built upon a Conversational Intelligence framework that is composed of many components. These components enable the chatbot with various functionalities like **(1)** classifying the intent of what the user said **(2)** extracting the entities of in the user's statement **(3)** extracting the sentiment of the user's statement, **(4)** generating a response or sampling a response from a predefined set of responses, as a reply to the users' statement (query). A conversational Intelligence framework is not limited to just these components. It can have any other component that helps in making the conversation more natural with a user or extract information from what the user said. 
 
 This framework needs to have four important features, which are,
 
@@ -205,7 +205,7 @@ Keep in mind that the Ovation-CI framework needs to be easily extensible. So, Pi
 
 Note that we have not defined the method signatures, data-structures and the data flow. These things are subject to change as they will depend a lot on how you wish to implement Ovation-CI. The other modules that we have defined can be changed too if you have a new innovative idea to implement them. Keep in mind that this is just to help you get the idea and not to force you to implement something exactly the same.
 
-# 2.a Intent Classification (Core Component of Ovation-CI)
+# 2.a Intent Classification
 
 Intent classification is usually the first component of any Conversational Intelligence framework. The second task that we are going to work on at OSA-alpha is **Intent Classification**. We do not differentiate the task of **Semantic Text Similarity** (STS) and Intent Classification. In Semantic Text Similarity, one generates a similarity score of two given texts. This idea can be extended and a new model can be trained to perform Intent Classification. For this task, the following is expected of the participants,
 
@@ -293,7 +293,7 @@ This endpoint should send `{"status": 1}` as a response when the training is ove
 ```
 On failure, this should return `{"status": 0}`
 
-# 2.b Entity Recognition (Core Component of Ovation-CI)
+# 2.b Entity Recognition
 
 Given a user's query we want to extract the [Named Entities](https://en.wikipedia.org/wiki/Named-entity_recognition) from them. This task has the following requirements,
 
@@ -359,7 +359,7 @@ This endpoint should send `{"status": 1}` on success and `{"status": 0}` on fail
 ```
 On failure, this should return `{"status": 0}`
 
-# 2.c Sentiment Analysis (Core Component of Ovation-CI)
+# 2.c Sentiment Analysis
 
 The third core component that we will focus on in OSA-alpha is **Sentiment Analysis**. For this task, we not just want to generate a sentiment score given an input query. What we are also interested in is to give a cause or give a reason for why did the model give this score. In this task, you have the following requirements,
 
