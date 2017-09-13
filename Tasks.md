@@ -12,7 +12,7 @@ At OSA-alpha, we are aiming at solving five important tasks in Conversational In
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**c.** **Sentiment Analysis**
 
-**3. Business Use-cases:** Develop demos for two business use-cases that will be presented at OSA-alpha using some existing open-source frameworks like [Rasa](https://rasa.ai/). 
+**3. Business Use-cases:** Develop demos for three business use-cases that will be presented at OSA-alpha using some existing open-source frameworks like [Rasa](https://rasa.ai/). 
 
 **4. Ovation Voice:** Develop demos for the same use-cases **(as mentioned above)** using the Ovation Voice Interface.
 
@@ -205,7 +205,7 @@ Keep in mind that the Ovation-CI framework needs to be easily extensible. So, Pi
 
 Note that we have not defined the method signatures, data-structures and the data flow. These things are subject to change as they will depend a lot on how you wish to implement Ovation-CI. The other modules that we have defined can be changed too if you have a new innovative idea to implement them. Keep in mind that this is just to help you get the idea and not to force you to implement something exactly the same.
 
-# 2. Intent Classification (Core Component of Ovation-CI)
+# 2.a Intent Classification (Core Component of Ovation-CI)
 
 Intent classification is usually the first component of any Conversational Intelligence framework. The second task that we are going to work on at OSA-alpha is **Intent Classification**. We do not differentiate the task of **Semantic Text Similarity** (STS) and Intent Classification. In Semantic Text Similarity, one generates a similarity score of two given texts. This idea can be extended and a new model can be trained to perform Intent Classification. For this task, the following is expected of the participants,
 
@@ -293,7 +293,7 @@ This endpoint should send `{"status": 1}` as a response when the training is ove
 ```
 On failure, this should return `{"status": 0}`
 
-# Entity Recognition (Core Component of Ovation-CI)
+# 2.b Entity Recognition (Core Component of Ovation-CI)
 
 Given a user's query we want to extract the [Named Entities](https://en.wikipedia.org/wiki/Named-entity_recognition) from them. This task has the following requirements,
 
@@ -359,7 +359,7 @@ This endpoint should send `{"status": 1}` on success and `{"status": 0}` on fail
 ```
 On failure, this should return `{"status": 0}`
 
-# Sentiment Analysis (Core Component of Ovation-CI)
+# 2.c Sentiment Analysis (Core Component of Ovation-CI)
 
 The third core component that we will focus on in OSA-alpha is **Sentiment Analysis**. For this task, we not just want to generate a sentiment score given an input query. What we are also interested in is to give a cause or give a reason for why did the model give this score. In this task, you have the following requirements,
 
@@ -414,4 +414,10 @@ This endpoint should send `{"status": 1}` on success and `{"status": 0}` on fail
 ```
 On failure, this should return `{"status": 0}`
 
-#
+# 3. Business Use-cases
+
+Three Business use cases will be presented at OSA-alpha and the task will be to develop a demo for each of the three use cases. Demos for three business use-cases can be developed using some existing open-source frameworks like [Rasa](https://rasa.ai/). The goal is to integrate Ovation-CI in the end with the demos. Keep in mind that if you integrate with Rasa then you might want to have a module that makes it easier to integrate with Ovation-CI too.
+
+# 4. Ovation Voice
+
+Implement the above three use cases as demos by using the Ovation-voice API. These demos should be pure voice based. The details of the use cases will be shared at OSA-alpha
