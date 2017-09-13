@@ -1,3 +1,5 @@
+![Ovation MindGarage](https://docs.google.com/drawings/d/e/2PACX-1vT8ek6nSC2UNliv7exfhoG20y1_GU1aXJoQSuZqza7z4KyxZpnfQ-XX4JyvFerMufwgked-5kAHCqAh/pub?w=2435&h=545)
+
 # Introduction
 
 In this wiki, we will explain how to use the [Ovation framework](https://github.com/mindgarage/Ovation) to build components of a chatbot. For **Ovation Summer Academy** (OSA) we have defined some tasks and business use-cases that the participating teams can choose from and work on during the course of the event. We have prepared these tasks such that they cover the scientific end of **Conversational Intelligence** (CI) and at the same time focus on realistic business scenarios that can make use of **Conversational Intelligence**.
