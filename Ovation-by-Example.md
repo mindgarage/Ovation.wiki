@@ -6,7 +6,7 @@ We realised that when working on NLU tasks, most of our time is invested in the 
 
 It is recommended to complete the basic requirements mentioned in the [**How to prepare for OSA**](https://github.com/mindgarage/Ovation/wiki#how-to-prepare-for-osa) section in the [Home](https://github.com/mindgarage/Ovation/wiki) Page.
 
-# A Tweet Emotion Classifier
+# 1. A Tweet Emotion Classifier
 
 Let us build a **Tweet Emotion Classifier** from scratch.
 
@@ -194,3 +194,7 @@ avg_test_acc = total_test_acc/n_test_iterations
 print("Avg Test Accuracy: {}\nAverage Test Loss: {}".format(avg_test_acc, 
                                                             avg_test_loss))
 ```
+
+# 2. A CONV BLSTM Regression Model for Sentiment Analysis
+
+To do so we will use a predefined Model and Template in Ovation-CI. 
