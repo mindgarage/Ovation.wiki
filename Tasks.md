@@ -33,7 +33,7 @@ This framework needs to have four important features, which are,
 ```json
 {
   "query": "hello Ovation",
-  "sentiment": {"score": 0.5, "coarse": "neutral", "cause": [] }
+  "sentiment": {"score": 0.5, "coarse": "neutral", "cause": [] },
   "intents": [
     {
       "intent": "greetings",
@@ -394,20 +394,24 @@ This endpoint should send `{"status": 1}` on success and `{"status": 0}` on fail
 
 4. **/cleanup**: This method should implement releasing of resources like, cleaning the memory, deleting files, persisting datastructures, etc. It should send `{"status": 1}` on success and `{"status": 0}` on failure as a response message.
 
-6. **/infer**: This should implement the model inference code. E.g., given data as input like `{"data": "I do not like your suggestion"}` it should return a sentiment score between **0** and **1**, a coarse sentiment value ("neutral", "positive", "negative"), cause/reason for generating this score ("not like") and the location in the text where the cause was extracted ()in the query and their confidence scores. E.g.,
+6. **/infer**: This should implement the model inference code. E.g., given data as input like `{"data": "I do not like your suggestion"}` it should return a sentiment score between **0** and **1**, a coarse sentiment value ("neutral", "positive", "negative"), cause/reason for generating this score ("not like" in the example) and the location in the text of the causes (if applicable). E.g.,
 
 ```json
 {
-  "query": "hello Ovation",
-  "entities": [
-        {
-          "start": 6,
-          "end": 12,
-          "value": "Ovation",
-          "entity": "organisation",
-          "confidence": 0.76
-        }
+  "query": "I do not like your suggestion",
+  "sentiment": {
+    "score": 0.1,
+    "coarse": "neutral",
+    "cause": [
+      {
+        "text": "do not like your suggestion",
+        "start": 2,
+        "end": 28
+      }
     ]
+  }
 }
 ```
 On failure, this should return `{"status": 0}`
+
+#
