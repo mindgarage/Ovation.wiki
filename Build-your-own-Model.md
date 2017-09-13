@@ -2,9 +2,11 @@
 
 Ovation-CI provides you with a template to build your own models. This makes it easier for you to write code to build your architecture.
 
-## The Model Template
+## How to Create your own Model
 
-The Model template is nothing but a class that has some methods that you may or maynot implement. This Class will by used by a **Trainer Script** to train this model. The template looks something like,
+To create your own model, you just need to create a new class that descends from the `Model` class defined in `models/model.py`. You'll notice that most of our `Model` classes do not currently descend from this `Model` class. This is because it is new and we plan to change this in the future (we are accepting contributions ;-) ).
+
+Your new model class needs to implement the following five methods:
 
 ```python
     class MyModel(Model):
@@ -63,9 +65,12 @@ The Model template is nothing but a class that has some methods that you may or 
             pass
 ```
 
+Your new class would then be used by a **Trainer Script** to train this model.
+
 ## Additionally
 
-You can extend this template by adding your own methods. Ideally, we had planned to have Base Classes for a different type of models that could be extended to build your own model. But we realised that every model has its own unique requirements and subtleties that would force you to create your own Class and not use the Base Class. So in **Ovation-CI Version 1.0** we have not implemented the Base Classes and kept it open for the participants to be creative and come up with the best possible way to create their model Classes. We hope to see a lot of variety in OSA and accordingly create Base Classes for different types of models in Ovation-CI Version 2.0
+We made sure to make the `Model` class as small as possible and tried documenting it as much as we could. This way, we expect you to be able to override the methods that you deem not optimal for whatever you are currently developing. In fact, we even recommend you to do so, if you feel the current code is not suiting your needs.
+
 
 # Example: A Siamese CNN BLSTM Model
 
@@ -107,7 +112,6 @@ class SiameseCNNLSTM(object):
         self.dropout_keep_prob = self.args.get("dropout")
 
     def create_placeholders(self):
-
         # A tensorflow Placeholder for the 1st input sentence. This
         # placeholder would expect data in the shape [BATCH_SIZE X
         # SEQ_MAX_LENGTH], where each row of this Tensor will contain a
@@ -127,7 +131,6 @@ class SiameseCNNLSTM(object):
         self.input_sim = tf.placeholder(tf.float32, [None], name="input_sim")
 
     def create_optimizer(self):
-
         # In this case we have used our own operations (ops) module to create
         #  an Optimizer. As you can see, the training_options has which
         # optimizer to use and what should be the learning rate.
@@ -389,39 +392,39 @@ class SiameseCNNLSTM(object):
 
     def train_step(self, sess, s1_batch, s2_batch, sim_batch,
                    epochs_completed, verbose=True):
-            """
-            A single train step
-            """
+        """
+        A single train step
+        """
 
-            # Prepare data to feed to the computation graph
-            feed_dict = {
-                self.input_s1: s1_batch,
-                self.input_s2: s2_batch,
-                self.input_sim: sim_batch,
-            }
+        # Prepare data to feed to the computation graph
+        feed_dict = {
+            self.input_s1: s1_batch,
+            self.input_s2: s2_batch,
+            self.input_sim: sim_batch,
+        }
 
-            # create a list of operations that you want to run and observe
-            ops = [self.tr_op_set, self.global_step, self.loss, self.distance]
+        # create a list of operations that you want to run and observe
+        ops = [self.tr_op_set, self.global_step, self.loss, self.distance]
 
-            # Add summaries if they exist
-            if hasattr(self, 'train_summary_op'):
-                ops.append(self.train_summary_op)
-                _, step, loss, sim, summaries = sess.run(ops,
-                    feed_dict)
-                self.train_summary_writer.add_summary(summaries, step)
-            else:
-                _, step, loss, sim = sess.run(ops, feed_dict)
+        # Add summaries if they exist
+        if hasattr(self, 'train_summary_op'):
+            ops.append(self.train_summary_op)
+            _, step, loss, sim, summaries = sess.run(ops,
+                feed_dict)
+            self.train_summary_writer.add_summary(summaries, step)
+        else:
+            _, step, loss, sim = sess.run(ops, feed_dict)
 
-            # Calculate the pearson correlation and mean squared error
-            pco = pearsonr(sim, sim_batch)
-            mse = mean_squared_error(sim_batch, sim)
+        # Calculate the pearson correlation and mean squared error
+        pco = pearsonr(sim, sim_batch)
+        mse = mean_squared_error(sim_batch, sim)
 
-            if verbose:
-                time_str = datetime.datetime.now().isoformat()
-                print("Epoch: {}\tTRAIN {}: Current Step{}\tLoss{:g}\t"
-                      "PCO:{}\tMSE={}".format(epochs_completed,
-                        time_str, step, loss, pco, mse))
-            return pco, mse, loss, step
+        if verbose:
+            time_str = datetime.datetime.now().isoformat()
+            print("Epoch: {}\tTRAIN {}: Current Step{}\tLoss{:g}\t"
+                  "PCO:{}\tMSE={}".format(epochs_completed,
+                      time_str, step, loss, pco, mse))
+        return pco, mse, loss, step
 
     def evaluate_step(self, sess, s1_batch, s2_batch, sim_batch, verbose=True):
         """
@@ -458,3 +461,4 @@ class SiameseCNNLSTM(object):
                     time_str, step, loss, pco, mse))
         return loss, pco, mse, sim
 ```
+
