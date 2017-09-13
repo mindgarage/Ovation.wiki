@@ -2,19 +2,19 @@
 
 At OSA-alpha, we are aiming at solving five important tasks in Conversational Intelligence. These tasks have been developed keeping in mind their business utility and scientific contribution. The following are the tasks 
 
-**1. A Deep Conversational Framework (Ovation-CI)**: Build a deep learning based Conversational Intelligence Framework that is actively trainable, stand-alone deployable, RESTful and easily extensible.
+**1. [A Deep Conversational Framework (Ovation-CI)](https://github.com/mindgarage/Ovation/wiki/Tasks#1-a-deep-learning-based-conversational-framework-ovation-ci)**: Build a deep learning based Conversational Intelligence Framework that is actively trainable, stand-alone deployable, RESTful and easily extensible.
 
 **2. Core Components of Ovation-CI:** Develop the building blocks of a Conversational Intelligence framework, which are,
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**a.** **Intent Classification**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**a.** [**Intent Classification**](https://github.com/mindgarage/Ovation/wiki/Tasks#2a-intent-classification-core-component-of-ovation-ci)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**b.** **Entity Recognition**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**b.** [**Entity Recognition**](https://github.com/mindgarage/Ovation/wiki/Tasks#2b-entity-recognition-core-component-of-ovation-ci)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**c.** **Sentiment Analysis**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**c.** [**Sentiment Analysis**](https://github.com/mindgarage/Ovation/wiki/Tasks#2c-sentiment-analysis-core-component-of-ovation-ci)
 
-**3. Business Use-cases:** Develop demos for three business use-cases that will be presented at OSA-alpha using some existing open-source frameworks like [Rasa](https://rasa.ai/). 
+**3. [Business Use-cases](https://github.com/mindgarage/Ovation/wiki/Tasks#3-business-use-cases):** Develop demos for three business use-cases that will be presented at OSA-alpha using some existing open-source frameworks like [Rasa](https://rasa.ai/). 
 
-**4. Ovation Voice:** Develop demos for the same use-cases **(as mentioned above)** using the Ovation Voice Interface.
+**4. [Ovation Voice](https://github.com/mindgarage/Ovation/wiki/Tasks#4-ovation-voice):** Develop demos for the same use-cases **(as mentioned above)** using the Ovation Voice Interface.
 
 The following sections will describe each of them in detail.
 
