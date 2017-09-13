@@ -1,6 +1,6 @@
 # Introduction
 
-At OSA-alpha, we are aiming at solving five important tasks in Conversational Intelligence. These tasks have been developed keeping in mind their business utility and scientific contribution. The following are the tasks 
+At OSA, we are aiming at solving five important tasks in Conversational Intelligence. These tasks have been developed keeping in mind their business utility and scientific contribution. The following are the tasks 
 
 **1. [A Deep Conversational Framework (Ovation-CI)](https://github.com/mindgarage/Ovation/wiki/Tasks#1-a-deep-learning-based-conversational-framework-ovation-ci)**: Build a deep learning based Conversational Intelligence Framework that is actively trainable, stand-alone deployable, is RESTful and easily extensible.
 
@@ -12,7 +12,7 @@ At OSA-alpha, we are aiming at solving five important tasks in Conversational In
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**c.** [**Sentiment Analysis**](https://github.com/mindgarage/Ovation/wiki/Tasks#2c-sentiment-analysis)
 
-**3. [Business Use-cases](https://github.com/mindgarage/Ovation/wiki/Tasks#3-business-use-cases):** Develop demos for three business use-cases that will be presented at OSA-alpha using some existing open-source frameworks like [Rasa](https://rasa.ai/). 
+**3. [Business Use-cases](https://github.com/mindgarage/Ovation/wiki/Tasks#3-business-use-cases):** Develop demos for three business use-cases that will be presented at OSA using some existing open-source frameworks like [Rasa](https://rasa.ai/). 
 
 **4. [Ovation Voice](https://github.com/mindgarage/Ovation/wiki/Tasks#4-ovation-voice):** Develop demos for the same use-cases **(as mentioned above)** using the Ovation Voice Interface.
 
@@ -207,7 +207,7 @@ Note that we have not defined the method signatures, data-structures and the dat
 
 # 2.a Intent Classification
 
-Intent classification is usually the first component of any Conversational Intelligence framework. The second task that we are going to work on at OSA-alpha is **Intent Classification**. We do not differentiate the task of **Semantic Text Similarity** (STS) and Intent Classification. In Semantic Text Similarity, one generates a similarity score of two given texts. This idea can be extended and a new model can be trained to perform Intent Classification. For this task, the following is expected of the participants,
+Intent classification is usually the first component of any Conversational Intelligence framework. The second task that we are going to work on at OSA is **Intent Classification**. We do not differentiate the task of **Semantic Text Similarity** (STS) and Intent Classification. In Semantic Text Similarity, one generates a similarity score of two given texts. This idea can be extended and a new model can be trained to perform Intent Classification. For this task, the following is expected of the participants,
 
 1. **Create a set of intents** using the [rasa-nlu-trainer](https://rasahq.github.io/rasa-nlu-trainer/). Keep in mind that our goal is to train our models with as less data as possible.
 
@@ -361,7 +361,7 @@ On failure, this should return `{"status": 0}`
 
 # 2.c Sentiment Analysis
 
-The third core component that we will focus on in OSA-alpha is **Sentiment Analysis**. For this task, we not just want to generate a sentiment score given an input query. What we are also interested in is to give a cause or give a reason for why did the model give this score. In this task, you have the following requirements,
+The third core component that we will focus on in OSA is **Sentiment Analysis**. For this task, we not just want to generate a sentiment score given an input query. What we are also interested in is to give a cause or give a reason for why did the model give this score. In this task, you have the following requirements,
 
 1. Train a Sentiment Analysis model using a Sentiment Analysis dataset in English/German. You will find more information about the datasets supported by the Ovation framework [here](https://github.com/mindgarage/Ovation/wiki/The-Datasets-API).
 
@@ -416,8 +416,8 @@ On failure, this should return `{"status": 0}`
 
 # 3. Business Use-cases
 
-Three Business use cases will be presented at OSA-alpha and the task will be to develop a demo for each of the three use cases. Demos for three business use-cases can be developed using some existing open-source frameworks like [Rasa](https://rasa.ai/). The goal is to integrate Ovation-CI in the end with the demos. Keep in mind that if you integrate with Rasa then you might want to have a module that makes it easier to integrate with Ovation-CI too.
+Three Business use cases will be presented at OSA and the task will be to develop a demo for each of the three use cases. Demos for three business use-cases can be developed using some existing open-source frameworks like [Rasa](https://rasa.ai/). The goal is to integrate Ovation-CI in the end with the demos. Keep in mind that if you integrate with Rasa then you might want to have a module that makes it easier to integrate with Ovation-CI too.
 
 # 4. Ovation Voice
 
-Implement the above three use cases as demos by using the Ovation-voice API. These demos should be pure voice based. The details of the use cases will be shared at OSA-alpha
+Implement the above three use cases as demos by using the Ovation-voice API. These demos should be pure voice based. The details of the use cases will be shared at OSA
