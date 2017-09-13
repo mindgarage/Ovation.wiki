@@ -138,3 +138,59 @@ train(sts, sts.metadata_path, sts.w2v)
 ```
 
 For example, you could consider that your vocabulary is too big or too small. One way to change the size of the vocabulary by only considering tokens that appear at least a certain number _n_ of times in the dataset. For all our datasets, this number _n_ is 5. This may not be suited for very small datasets, where actually relevant tokens might appear only once or twice. On the other hand, if a dataset is too big, then even very irrelevant tokens might appear many more times than 5.
+
+# What does a Dataset object have?
+
+These dataset objects that you create also have additional information about the dataset. The following code snippet shows all of them,
+
+```python
+# Instantiate a new object of the dataset STS
+sts = STS()
+
+print(sts.dataset_path)
+# path to the directory where the dataset is located
+
+print(sts.train_path)
+# path to the training file
+
+print(sts.validation_path)
+# path to the validation file
+
+print(sts.test_path)
+# path to the test file
+
+print(sts.vocab_path)
+# path to the vocabulary file. This file is a tab separated 
+# file with every line containing a term and its frequency separated by tabs
+
+print(sts.metadata_path)
+# This file is exactly the same as the vocab file but has a header on the top
+# This file is used for Tensorflow Embedding visualization
+
+print(sts.w2v_path)
+# Path to the preloaded word2vec matrix that corresponds to the vocabulary
+# It is a .npy file and can be loaded using numpy 
+
+print(sts.w2i)
+# A dictionary with terms in the vocabulary as keys and their corresponding ids as values
+
+print(sts.i2w)
+# A dictionary with ids if the terms in the vocabulary as keys and terms themselves as values
+
+print(sts.w2v[:10])
+# Prints the preloaded word embeddings for the first 10 terms in the vocabulary
+
+print(sts.vocab_size)
+# size of the vocabulary
+
+# A helper class for fetching preprocessed training batches
+sts.train
+
+# A helper class for fetching preprocessed validation batches
+sts.validation
+
+# A helper class for fetching preprocessed test batches
+sts.test
+```
+
+To look into the code [here](https://github.com/mindgarage/Ovation/tree/develop/datasets) and explore all the datasets.
