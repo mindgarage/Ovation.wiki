@@ -32,22 +32,24 @@ The pages below describe what is present in the Ovation Framework. In _PART I_ b
 
 1. [**Tasks**](https://github.com/mindgarage/Ovation/wiki/Tasks): Tasks descriptions and how to address them;
 
-2. [**Ovation by Example**](https://github.com/mindgarage/Ovation/wiki/Ovation-by-Example): An example of how to use the Ovation framework and its various modules;
+2. [**Integrate With Rasa**](https://github.com/mindgarage/Ovation/wiki/Tasks): Explains how you can integrate your models with Rasa.
+
+3. [**Ovation by Example**](https://github.com/mindgarage/Ovation/wiki/Ovation-by-Example): An example of how to use the Ovation framework and its various modules;
 
 ### PART II
 
-3. [**Components of Ovation**](https://github.com/mindgarage/Ovation/wiki/Components-of-Ovation): Description of all the components of Ovation;
+4. [**Components of Ovation**](https://github.com/mindgarage/Ovation/wiki/Components-of-Ovation): Description of all the components of Ovation;
 
-4. [**The Datasets API**](https://github.com/mindgarage/Ovation/wiki/The-Datasets-API): Information on how to access data present in the supported datasets, and which datasets are available;
+5. [**The Datasets API**](https://github.com/mindgarage/Ovation/wiki/The-Datasets-API): Information on how to access data present in the supported datasets, and which datasets are available;
 
-5. [**Build your own Model**](https://github.com/mindgarage/Ovation/wiki/Build-your-own-Model): How to create your own model using Ovation;
+6. [**Build your own Model**](https://github.com/mindgarage/Ovation/wiki/Build-your-own-Model): How to create your own model using Ovation;
 
-6. [**Using Templates**](https://github.com/mindgarage/Ovation/wiki/Using-Templates): How to use existing templates to write your own model in minutes;
+7. [**Using Templates**](https://github.com/mindgarage/Ovation/wiki/Using-Templates): How to use existing templates to write your own model in minutes;
 
-7. [**Ovation-voice**](https://github.com/mindgarage/Ovation/wiki/Ovation-Voice): How to use the Ovation voice interface to build a voice based bot;
+8. [**Ovation-voice**](https://github.com/mindgarage/Ovation/wiki/Ovation-Voice): How to use the Ovation voice interface to build a voice based bot;
 
-8. [**Tools**](https://github.com/mindgarage/Ovation/wiki/Tools): How to use some of the additional tools that Ovation provides;
+9. [**Tools**](https://github.com/mindgarage/Ovation/wiki/Tools): How to use some of the additional tools that Ovation provides;
 
 ### PART III
 
-9. [**Contribution Guidelines**](https://github.com/mindgarage/Ovation/wiki/Contribution-Guidelines): How to contribute to the Ovation framework.
+10. [**Contribution Guidelines**](https://github.com/mindgarage/Ovation/wiki/Contribution-Guidelines): How to contribute to the Ovation framework.
