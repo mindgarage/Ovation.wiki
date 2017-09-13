@@ -195,6 +195,12 @@ print("Avg Test Accuracy: {}\nAverage Test Loss: {}".format(avg_test_acc,
                                                             avg_test_loss))
 ```
 
-# 2. A CONV BLSTM Regression Model for Sentiment Analysis
+# 2. A Sentiment Analysis Model
 
-To do so we will use a predefined Model and Template in Ovation-CI. 
+To Train a Sentiment Analysis model we will use a template provided in OSA-CI. You can refer to the source code of the template [here](https://github.com/mindgarage/Ovation/blob/develop/templates/sentiment_analysis_regression.py), and the Model [here](https://github.com/mindgarage/Ovation/blob/develop/models/sentence_sentiment_regressor.py).
+
+```sh
+python templates/sentiment_analysis_regression.py --dataset=amazon_de --rnn_layers=3 --n_filters=300 --sequence_length=120 --batch_size=128 --gpu_fraction=0.4
+```
+
+This script will train a CNN BLSTM Sentiment analysis model on the Amazon Reviews German dataset. You can easily extend this template by adding your own functions or use the template and change the Model that it uses with your own. To understand how to write your own model, refer to the [**Build Your Own Model**](https://github.com/mindgarage/Ovation/wiki/Build-your-own-Model) page. If you want to know how to use the existing templates, then refer to the [**Using Templates**](https://github.com/mindgarage/Ovation/wiki/Build-your-own-Model) page.
