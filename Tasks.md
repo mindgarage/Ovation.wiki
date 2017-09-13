@@ -166,11 +166,11 @@ A pipeline is built up of **Blocks**. Blocks can be run in two modes. **(1)** Tr
 
 #### The Train Mode
 
-In the train mode the **Block** receives some data and it calles the `train()`, `save()`, and `cleanup()` methods one after the other. This makes sure that a new model has been trained and persisted for future use.
+In the train mode the **Block** receives some data and it calls the `train()`, `save()`, and `cleanup()` methods one after the other. This makes sure that a new model has been trained and persisted for future use.
 
 #### The Infer Mode
 
-In the Infer Mode the `infer()` method of the Block is called and the output is collected before moving on to the next **Block**.
+In the Infer Mode, the `infer()` method of the Block is called and the output is collected before moving on to the next **Block**.
 
 #### Life Cycle of a Block
 
@@ -221,7 +221,7 @@ If you want to refer to some template STS models that you can use out of the box
 
 The Intent Classification Server that you will deploy should have the following endpoints
 
-1. **/preinit**: This should contain all the boilerplate code like loading the model, building the data structures, etc. It should send a `{"status": 1}` on success and `{"status": 0}` on failure as a response.
+1. **/preinit**: This should contain all the boilerplate code for loading the model, building the data structures, etc. It should send a `{"status": 1}` on success and `{"status": 0}` on failure as a response.
 
 2. **/train**: This should contain the code to train a new model given input data in the following format:
 ```json
@@ -268,7 +268,7 @@ This endpoint should send `{"status": 1}` as a response when the training is ove
 
 3. **/save**: This endpoint should save the current model that is being used. Similar to **/train**, it should also send `{"status": 1}` on success and `{"status": 0}` on failure as a response message.
 
-4. **/cleanup**: This method should implement releasing of resources like, cleaning the memory, deleting files, persisting datastructures, etc. It should send `{"status": 1}` on success and `{"status": 0}` on failure as a response message.
+4. **/cleanup**: This method should implement releasing of resources like, cleaning the memory, deleting files, persisting data structures, etc. It should send `{"status": 1}` on success and `{"status": 0}` on failure as a response message.
 
 6. **/infer**: This should implement the model inference code. E.g., given data as input like `{"data": "hello Ovation"}` it should return all possible intents with their confidence scores. E.g.,
 
@@ -297,7 +297,7 @@ On failure, this should return `{"status": 0}`
 
 Given a user's query we want to extract the [Named Entities](https://en.wikipedia.org/wiki/Named-entity_recognition) from them. This task has the following requirements,
 
-1. Train a Named Entity Recognition (NER) model using an NER dataset (English/German). You will find more information about the datasets supported by the Ovation framework [here](https://github.com/mindgarage/Ovation/wiki/The-Datasets-API).
+1. Train a Named Entity Recognition (NER) model using a NER dataset (English/German). You will find more information about the datasets supported by the Ovation framework [here](https://github.com/mindgarage/Ovation/wiki/The-Datasets-API).
 
 2. **Deploy** your model as a server
 
