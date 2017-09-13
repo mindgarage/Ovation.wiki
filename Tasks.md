@@ -203,3 +203,93 @@ Keep in mind that the Ovation-CI framework needs to be easily extensible. So, Pi
 ### Additional Information
 
 Note that we have not defined the method signatures, data-structures and the data flow. These things are subject to change as they will depend a lot on how you wish to implement Ovation-CI. The other modules that we have defined can be changed too if you have a new innovative idea to implement them. Keep in mind that this is just to help you get the idea and not to force you to implement something exactly the same.
+
+# Intent Classification (Core Components of Ovation-CI)
+
+Intent classification is usually the first component of any Conversational Intelligence framework. The second task that we are going to work on at OSA-alpha is **Intent Classification**. We do not differentiate the task of **Semantic Text Similarity** (STS) and Intent Classification. In Semantic Text Similarity, one generates a similarity score of two given texts. This idea can be extended and a new model can be trained to perform Intent Classification. For this task, the following is expected of the participants,
+
+1. Create a set of intents using the [rasa-nlu-trainer](https://rasahq.github.io/rasa-nlu-trainer/). Keep in mind that our goal is to train our models with as less data as possible.
+2. Train an Intent Classifier using the intents that you created.
+3. Deploy your model as a server
+
+If you want to refer to some template STS models that you can use out of the box, then you can find them [here](https://github.com/mindgarage/Ovation/tree/develop/templates). If you want to know how to use existing templates then you can refer to the [**Using Templates**](https://github.com/mindgarage/Ovation/wiki/Using-Templates) page.
+
+# Required Endpoints
+
+The Intent Classification Server that you will deploy should have the following endpoints
+
+1. **/preinit**: This should contain all the boilerplate code like loading the model, building the data structures, etc. It should send a `{"status": 1}` on success and `{"status": 0}` on failure as a response.
+
+2. **/train**: This should contain the code to train a new model given input data in the following format:
+```json
+{
+  "data": [
+    {
+      "text": "yes",
+      "intent": "affirm",
+      "entities": []
+    },
+    {
+      "text": "yep",
+      "intent": "affirm",
+      "entities": []
+    },
+    {
+      "text": "yeah",
+      "intent": "affirm",
+      "entities": []
+    },
+    {
+        "text": "Techniker Krankenkasse offices in Kaiserslautern",
+        "intent": "inquiry",
+        "entities": [
+          {
+            "start": 34,
+            "end": 48,
+            "value": "Kaiserslautern",
+            "entity": "location"
+          },
+          {
+            "start": 0,
+            "end": 22,
+            "value": "Techniker Krankenkasse",
+            "entity": "organisation"
+          }
+        ]
+      }
+    ]
+}
+```
+
+This endpoint should send `{"status": 1}` as a response when the training is over, and `{"status": 0}` if some error occurred or the model could not be trained for some reason. You should ideally add a status message as well. We leave everything else to your creativity.
+
+3. **/save**: This endpoint should save the current model that is being used. Similar to **/train**, it should also send `{"status": 1}` on success and `{"status": 0}` on failure as a response message.
+
+4. **/cleanup**: This method should implement releasing of resources like, cleaning the memory, deleting files, persisting datastructures, etc. It should send `{"status": 1}` on success and `{"status": 0}` on failure as a response message.
+
+5. **/infer**: This should implement the model inference code. E.g., given data as input like `{"data": "hello Ovation"}` it should return all possible intents with their confidence scores. E.g.
+
+6. **/infer**: This should implement the model inference code. E.g., given data as input like `{"data": "hello Ovation"}` it should return all possible intents with their confidence scores. E.g.,
+
+```json
+{
+  "query": "hello Ovation",
+  "intents": [
+    {
+      "intent": "greetings",
+      "intent_id": 1,
+      "confidence": 0.85
+    },
+    {
+      "intent": "welcome",
+      "intent_id": 2,
+      "confidence": 0.15
+    }
+    ],
+  "status": 1,
+  "message": "success"
+}
+```
+On failure, this should return `{"status": 0}`
+
+
