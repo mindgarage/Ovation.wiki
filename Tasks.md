@@ -6,11 +6,11 @@ At OSA-alpha, we are aiming at solving five important tasks in Conversational In
 
 **2. Core Components of Ovation-CI:** Develop the building blocks of a Conversational Intelligence framework, which are,
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**a.** [**Intent Classification**](https://github.com/mindgarage/Ovation/wiki/Tasks#2a-intent-classification-core-component-of-ovation-ci)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**a.** [**Intent Classification**](https://github.com/mindgarage/Ovation/wiki/Tasks#2a-intent-classification)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**b.** [**Entity Recognition**](https://github.com/mindgarage/Ovation/wiki/Tasks#2b-entity-recognition-core-component-of-ovation-ci)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**b.** [**Entity Recognition**](https://github.com/mindgarage/Ovation/wiki/Tasks#2b-entity-recognition)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**c.** [**Sentiment Analysis**](https://github.com/mindgarage/Ovation/wiki/Tasks#2c-sentiment-analysis-core-component-of-ovation-ci)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**c.** [**Sentiment Analysis**](https://github.com/mindgarage/Ovation/wiki/Tasks#2c-sentiment-analysis)
 
 **3. [Business Use-cases](https://github.com/mindgarage/Ovation/wiki/Tasks#3-business-use-cases):** Develop demos for three business use-cases that will be presented at OSA-alpha using some existing open-source frameworks like [Rasa](https://rasa.ai/). 
 
