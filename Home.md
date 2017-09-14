@@ -55,3 +55,5 @@ The pages below describe what is present in the Ovation Framework. In _PART I_ b
 ### PART III
 
 10. [**Contribution Guidelines**](https://github.com/mindgarage/Ovation/wiki/Contribution-Guidelines): How to contribute to the Ovation framework.
+
+11. [**Pre Trained Models, Environment, Datasets and User Accounts**](https://github.com/mindgarage/Ovation/wiki/Pre-Trained-Models,-Environment,-Datasets-and-User-Accounts): Some information about where the datasets are, what dependencies needs to be installed and what are the user accounts that the participants will used and what pre-trained models Ovation-CI provides.
