@@ -1,6 +1,4 @@
-**1. [A Deep Conversational Framework (Ovation-CI)](https://github.com/mindgarage/Ovation/wiki/Tasks#1-a-deep-learning-based-conversational-framework-ovation-ci)**: Build a deep learning based Conversational Intelligence Framework that is actively trainable, stand-alone deployable, is RESTful and easily extensible.
-
-# 1. A Deep Learning based Conversational Framework (Ovation-CI)
+We want to build a deep learning based Conversational Intelligence Framework that is actively trainable, stand-alone deployable, is RESTful and easily extensible.
 
 Every chatbot is built upon a Conversational Intelligence framework that is composed of many components. These components enable the chatbot with various functionalities like **(1)** classifying the intent of what the user said **(2)** extracting the entities of in the user's statement **(3)** extracting the sentiment of the user's statement, **(4)** generating a response or sampling a response from a predefined set of responses, as a reply to the users' statement (query). A conversational Intelligence framework is not limited to just these components. It can have any other component that helps in making the conversation more natural with a user or extract information from what the user said. 
 
