@@ -102,7 +102,7 @@ git remote set-url origin https://github.com/myuser/Ovation
 
 Before proceeding with your coding, **DON'T FORGET TO PULL THE LATEST CHANGES**. I.e., do
 
-``
+```
 # Gets the latest version of master
 git pull origin master
-``
+```
