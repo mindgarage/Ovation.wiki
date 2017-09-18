@@ -10,6 +10,9 @@ At OSA, we are aiming at solving five important tasks in Conversational Intellig
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**c.** [**Sentiment Analysis**](https://github.com/mindgarage/Ovation/wiki/Tasks#1c-sentiment-analysis)
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**d.** [**Integration with rasa-NLU**]()
+
+
 **2. [Business Use-cases](https://github.com/mindgarage/Ovation/wiki/Tasks#2-business-use-cases):** Develop demos for three business use-cases that will be presented at OSA using some existing open-source frameworks like [Rasa](https://rasa.ai/). 
 
 **3. [Ovation Voice](https://github.com/mindgarage/Ovation/wiki/Tasks#3-ovation-voice):** Develop demos for the same use-cases **(as mentioned above)** using the Ovation Voice Interface.
