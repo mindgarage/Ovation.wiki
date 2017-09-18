@@ -46,27 +46,63 @@ All machines have a `ssh_config` file that allows easy access to any machine. Fo
 ssh mg3
 ```
 
+### Wifi
 
+Name of the Wifi: MindGarage
+Password for Wifi: !ns!ders@33490809
 
-The Ovation framework is already set in `~/projects/Ovation` (don't forget to activate the virtual environment if you want to run the code)
+### Contributions to Ovation
 
 DO READ THE CONTRIBUTION GUIDELINES BEFORE STARTING ANYTHING!
 
-Each group is assigned to one machine (see stickers on the table)
+They are [here](https://github.com/mindgarage/Ovation/wiki/Contribution-Guidelines).
 
-Password for Wifi: !ns!ders@33490809
+### Things already present in the Computers
 
-In the mg# (replace # with the machine ID) user of each machine there is already a virtual environment in `~/venvs/osa`)
+After you log into the relevant account in your machine, you will see that the Ovation framework is already set in `~/projects/Ovation`. This code was cloned directly from the Ovation repository in `https://github.com/mindgarage/Ovation.git`. You'll have to change some configurations to be able to use the code there to refer to your own fork (see below).
 
-Data does not need to be installed. We have put everything in /scratch/OSA
+You will also find a virtual environment in `~/venvs/osa`.
 
+All the data we could provide you will be present in `/scratch`.
 
+### Using tensorflow
 
+**DO NOT FORGET TO ACTIVATE YOUR VIRTUAL ENVIRONMENT!**
 
-# Using the repositories already present in the machines
-
+That is, you want to run `source ~/venvs/osa/activate` before anything.
 
 # Forking your new repository
 
+This is super easy. Just
 
-# 
+ 1) log into Github
+ 2) go to [the Ovation repository in Github](https://github.com/mindgarage/Ovation)
+ 3) in the top right of the screen, click in `Fork`
+
+Done. Now you'll find a new repository in your account.
+
+# Using the repositories already present in the machines
+
+The code present in `~/projects/Ovation` was cloned directly from the Ovation repository. But we expect you to create your own fork (see above) in Github and make Pull Requests to the `develop` branch when you. Therefore, you'll need to add a new repository to the git configuration:
+
+```sh
+# Change directory to the Ovation code
+cd ~/projects/Ovation
+
+# Rename the `origin` repository to your new fork
+git remote set-url origin <link-to-your-repository>
+```
+
+The link to your repository is the link you use to clone your repository. It is the link you get when you click in the green button "Clone or download" in the right of the screen in Github when you go to your repository. So, for example, if your username were myuser, it would probably be something like `https://github.com/myuser/Ovation`. In that case, you'd have to do:
+
+```sh
+# Rename the `origin` repository to your new fork
+git remote set-url origin https://github.com/myuser/Ovation
+```
+
+Before proceeding with your coding, **DON'T FORGET TO PULL THE LATEST CHANGES**. I.e., do
+
+``
+# Gets the latest version of master
+git pull origin master
+``
