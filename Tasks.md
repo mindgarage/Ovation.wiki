@@ -155,7 +155,7 @@ This endpoint should send `{"status": 1}` on success and `{"status": 0}` on fail
 
 4. **/cleanup**: This method should implement releasing of resources like, cleaning the memory, deleting files, persisting datastructures, etc. It should send `{"status": 1}` on success and `{"status": 0}` on failure as a response message.
 
-6. **/infer**: This should implement the model inference code. E.g., given data as input like `{"data": "hello Ovation"}` it should return all possible entities, their location (start and end indices) in the query and their confidence scores. E.g.,
+5. **/infer**: This should implement the model inference code. E.g., given data as input like `{"data": "hello Ovation"}` it should return all possible entities, their location (start and end indices) in the query and their confidence scores. E.g.,
 
 ```json
 {
@@ -227,6 +227,12 @@ This endpoint should send `{"status": 1}` on success and `{"status": 0}` on fail
 }
 ```
 On failure, this should return `{"status": 0}`
+
+# 1.d Integration with rasa-NLU
+
+Once we have servers for any of the previous tasks, we would like to try to integrate them with [Rasa](https://rasa.ai/). Rasa uses a pipeline for processing its input, and we could exploit this pipeline by adding new modules in the pipeline or modifying some of the existing modules according to our needs. You can find more about the pipeline [here](http://rasa-nlu.readthedocs.io/en/latest/pipeline.html).
+
+For more information on how exactly to do that, refer to the page about the [Rasa integration](https://github.com/mindgarage/Ovation/wiki/Integrate-with-Rasa), or, alternatively, talk to Shan, who has had some successes in this direction.
 
 # 2. Business Use-cases
 
